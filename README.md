@@ -8,8 +8,7 @@ Does patent quantity or patent influence predict firms' future abnormal stock re
 
 The analysis combines U.S. patent metadata and firm links with Compustat North America annual fundamentals and CRSP monthly stock and market-return data, accessed through Wharton Research Data Services (WRDS). Patent grants cover 2011–2019; accounting data cover 2010–2019; stock-return data extend through June 2025 to measure the five-year post-grant window.
 
-The licensed source datasets and extracted `.rds` files are not included. They must be accessed through an authorized WRDS account. Only project code and permitted report outputs should be published.
-
+The licensed source datasets and extracted `.rds` files are not included.
 ## Methods
 
 The analysis builds a firm-month panel, measures patent quantity and grant-year-normalized forward citations, and estimates cumulative abnormal returns over 12-, 36-, and 60-month post-grant windows. OLS models include firm controls for size, leverage, book-to-market, profitability, and R&D; industry-interaction models compare pharmaceutical firms with other firms. Robustness checks use fractional allocation of co-assigned patents and citations scaled by lagged R&D.
@@ -22,7 +21,7 @@ These are predictive associations, not proof of causation. The report notes over
 
 ## Files and report
 
-- `patent-influence-stock-returns.Rmd` — anonymized analysis source.
+- `patent-influence-stock-returns.Rmd` — code and research analysis.
 - `index.html` — knitted report, including the charts. The code is provided separately in the `.Rmd` source.
 
-The R Markdown source expects the WRDS extracts locally when it is knitted. Keep those data files outside this public repository. The HTML report is self-contained, so it does not need a companion assets folder.
+
