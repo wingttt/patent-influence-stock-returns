@@ -1,7 +1,6 @@
 ---
 title: "Patent Quantity vs. Patent Influence: Delayed Market Pricing and Industry Heterogeneity in Corporate Innovation"
-subtitle: "ACCT3112 Group Research Project"
-author: "Group 16"
+author: "Wing Tong"
 
 output:
   html_document:
