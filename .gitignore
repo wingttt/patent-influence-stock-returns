@@ -1,0 +1,3 @@
+# WRDS extracts are licensed; keep local and never commit.
+*.rds
+*.RDS
