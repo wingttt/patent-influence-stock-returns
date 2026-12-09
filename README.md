@@ -23,6 +23,6 @@ These are predictive associations, not proof of causation. The report notes over
 ## Files and report
 
 - `patent-influence-stock-returns.Rmd` — anonymized analysis source.
-- `index.html` — add the knitted HTML report here after rendering the R Markdown file.
+- `index.html` — knitted report, including the charts. The code is provided separately in the `.Rmd` source.
 
-The R Markdown source expects the WRDS extracts locally when it is knitted. Keep those data files outside this public repository. Once `index.html` is added, enable GitHub Pages from `main` and the repository root to publish the report.
+The R Markdown source expects the WRDS extracts locally when it is knitted. Keep those data files outside this public repository. The HTML report is self-contained, so it does not need a companion assets folder.
